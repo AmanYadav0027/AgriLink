@@ -430,21 +430,21 @@ const TECH = [
 const TEAM = [
   {
     name: "Zaid Aslam Dhanse",
-    role: "Project Leader / PM",
+    role: "Presentaion Lead",
     resp: "Vision, coordination, task prioritization, presentation",
     emoji: "🎯",
     color: "#256b30",
   },
   {
     name: "Pratik Ravindra Jojode",
-    role: "Backend Lead Developer",
+    role: "Backend Developer",
     resp: "Server architecture, database design, API (Node.js/NestJS)",
     emoji: "⚙️",
     color: "#d97706",
   },
   {
     name: "Aman Ashok Yadav",
-    role: "Frontend Lead Developer",
+    role: "Project Leader / Frontend Developer",
     resp: "PWA development, UI/UX design (React)",
     emoji: "🎨",
     color: "#2d8a3e",
@@ -1829,9 +1829,7 @@ export default function App() {
                 marginBottom: 3,
                 fontWeight: 600,
               }}
-            >
-              Smart India Hackathon 2025
-            </div>
+            ></div>
             <div
               style={{
                 fontSize: 10,
