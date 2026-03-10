@@ -1,16 +1,33 @@
-# React + Vite
+# Agri-Link: Operator Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **India's "LinkedIn for Farmers," digitizing trust for the rural workforce.**
 
-Currently, two official plugins are available:
+# Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Agri-Link is a digital labor employment platform designed to bridge the gap between agricultural labor demand and supply. This repository contains the **Front-End Operator Dashboard (AgriLink)**, built to help platform operators monitor the hyper-local job marketplace, track worker verifications, and manage incoming IVR (Interactive Voice Response) logs.
 
-## React Compiler
+**Live Demo:** [Insert your deployed link here later]
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Key Features
 
-## Expanding the ESLint configuration
+- **Live Job Marketplace Feed:** Real-time monitoring of agricultural job postings (e.g., Harvesting, Sowing) with status indicators and wage tracking.
+- **Digital Worker Passbooks:** A directory of top-rated workers highlighting verified skill badges (e.g., "Drone Sprayer," "Polyhouse Expert") and job completion histories.
+- **IVR System Activity Logging:** A dedicated interface to track and manage automated voice requests from low-literacy users.
+- **District Performance Metrics:** Visualized data tracking platform adoption and geo-location matching efficiency across pilot regions (e.g., Nashik).
+- **Custom Animations & UI:** Built without heavy external component libraries, utilizing raw CSS keyframes and variables for a highly optimized, responsive experience.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Technology Stack
+
+- **Framework:** React.js (Vite)
+- **Styling:** Modern CSS3 (Custom Properties, Grid/Flexbox, Keyframe Animations)
+- **Icons:** Lucide-React
+- **State Management:** React Hooks (`useState`, `useEffect`)
+
+# Local Installation & Setup
+
+To run this project locally on your machine, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/AmanYadav0027/agrilink.git](https://github.com/AmanYadav0027/agrilink.git)
+   ```
